@@ -1,0 +1,5 @@
+{
+  "name": "MeAi Product Health Score Dashboard",
+  "description": "A dashboard that consolidates multiple product KPIs (adoption, retention, engagement, revenue, bug counts, NPS) into a single, composite Product Health Score from 0 to 100, providing a breakdown by component and trend alerts.",
+  "requestFramePermissions": []
+}
